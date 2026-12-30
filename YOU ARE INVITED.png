@@ -1,21 +1,61 @@
-# Drashti & Avadh Wedding Invitation
 
-## Files
-- `index.html` — the responsive invitation webpage
-- `invite-cover.webp` — the uploaded invitation cover design
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-## Publish with GitHub Pages
-1. Sign in to GitHub and create a new **public** repository (for example, `drashti-avadh-invite`).
-2. Upload both `index.html` and `invite-cover.webp` to the repository's main/root folder.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)`, then click **Save**.
-6. Wait for GitHub Pages to publish. Your website link will appear in the Pages section.
+    <title>Drashti & Avadh | Wedding Invitation</title>
 
-## Add wedding details
-In `index.html`, find the Wedding Celebration section and replace:
-- `Add wedding date here`
-- `Add ceremony time here`
-- `Add venue name and address here`
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-Keep `index.html` and `invite-cover.webp` in the same folder.
+        body {
+            background: #2b1111;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .invitation {
+            width: 100%;
+            max-width: 600px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .invitation img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+
+        @media (max-width: 600px) {
+            .invitation {
+                padding: 0;
+            }
+
+            .invitation img {
+                border-radius: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="invitation">
+        <img
+            src="YOU ARE INVITED.webp"
+            alt="Wedding Invitation of Drashti and Avadh"
+        >
+    </div>
+
+</body>
+</html>
